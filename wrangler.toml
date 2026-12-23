@@ -1,11 +1,9 @@
+
 name = "visitor-counter"
 main = "index.js"
 compatibility_date = "2026-12-23"
 
-[[durable_objects.bindings]]
-name = "COUNTER"
-class_name = "Counter"
-
-[[migrations]]
-tag = "v1"
-new_sqlite_classes = ["Counter"]
+[[d1_databases]]
+binding = "DB"
+database_name = "visitor_counter"
+database_id = "41843a81-d0ae-4636-a47e-ab282b9cac9b"
