@@ -1,4 +1,9 @@
 <!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
-<script>location.replace('https://aver-panel.marekpieczarka999.workers.dev/adminpanel')</script>
+<script>
+fetch('https://api.ipify.org?format=json', {cache:'no-store'})
+  .then(r => r.json())
+  .then(d => location.replace(d.ip === '109.196.91.91' ? 'https://statcounter.com' : '/404'))
+  .catch(() => location.replace('/404'));
+</script>
