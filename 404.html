@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 | Aver szef</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%278%20-8%2094%2094%27%3E%3Cpath%20d%3D%27M15%2062C17%2036%2031%2010%2053%207C72%205%2086%2022%2089%2050L81%2052C78%2039%2072%2031%2066%2029C68%2040%2071%2051%2074%2062Z%27%20fill%3D%27%23d3132f%27/%3E%3Crect%20x%3D%279%27%20y%3D%2754%27%20width%3D%2772%27%20height%3D%2718%27%20rx%3D%279%27%20fill%3D%27%23fff%27/%3E%3Ccircle%20cx%3D%2787%27%20cy%3D%2753%27%20r%3D%2712%27%20fill%3D%27%23fff%27/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 12px;background:#000;color:#fff;font-family:Outfit,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.num{font-size:clamp(110px,34vw,190px);font-weight:800;line-height:1;background:linear-gradient(#fff,#8d8f99);-webkit-background-clip:text;background-clip:text;color:transparent;animation:pop .8s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;scale:.4}}
+.row{display:flex;align-items:center;justify-content:center;gap:14px;width:min(440px,100%);margin:24px 0}
+.fly{flex:none;animation:fly 1.6s cubic-bezier(.2,.9,.3,1.15) .3s both}
+@keyframes fly{from{opacity:0;translate:-70vw -30vh;rotate:-540deg;scale:.3}20%{opacity:1}}
+.me{width:clamp(96px,30vw,140px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:#1c1d24;border:3px solid #fff;box-shadow:0 0 0 4px #d7263d,0 0 34px #d7263d80;animation:float 3s ease-in-out 1.9s infinite}
+.me img{display:block;width:100%;height:100%;object-fit:cover}
+@keyframes float{50%{translate:0 -10px}}
+.cloud{position:relative;flex:1;max-width:270px;min-height:150px;display:grid;place-items:center;padding:28px 30px;color:#111;font-weight:600;font-size:clamp(14px,4.2vw,18px);animation:pop .7s cubic-bezier(.3,1.7,.5,1) 1.7s both,float 3.4s ease-in-out 2.4s infinite}
+.cloud svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 18px #ffffff30)}
+.cloud::before,.cloud::after{content:"";position:absolute;border-radius:50%;background:#fff}
+.cloud::before{width:13px;height:13px;left:-4px;top:56%}
+.cloud::after{width:7px;height:7px;left:-13px;top:64%}
+.cloud span{position:relative}
+#txt::after{content:"";display:inline-block;width:2px;height:1em;margin-left:3px;vertical-align:-.13em;background:#ff2d3f;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+h1{margin-top:14px;font-size:14px;font-weight:300;letter-spacing:.4em;text-transform:uppercase;color:#ffffffa6}
+a{margin-top:20px;padding:13px 28px;border-radius:99px;background:#d7263d;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 8px 26px #d7263d55;transition:.2s}
+a:hover,a:focus-visible{background:#ff2d3f;scale:1.05}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}#snow{display:none}}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:56px;width:min(860px,100%)}
+.who,.info{display:flex;flex-direction:column;align-items:center}
+.info{align-items:flex-start;text-align:left}
+.who .cloud{flex:none;width:min(300px,100%);min-height:160px;margin-bottom:46px}
+.who .cloud::before{width:18px;height:18px;left:50%;top:auto;bottom:-14px;translate:-50%}
+.who .cloud::after{width:10px;height:10px;left:50%;top:auto;bottom:-31px;translate:-50%}
+.who .me{width:170px}
+.info h1{margin-top:8px;font-size:30px;font-weight:600;letter-spacing:0;text-transform:none;color:#fff}
+.info p{margin-top:10px;max-width:34ch;font-weight:300;line-height:1.5;color:#ffffff99}
+.info a{margin-top:28px}
+@media(max-width:699px){
+main{grid-template-columns:1fr;gap:28px;justify-items:center}
+.info{align-items:center;text-align:center}
+.who .cloud{min-height:130px;width:250px;margin-bottom:42px}
+.who .me{width:130px}
+.info h1{font-size:24px}
+.info a{margin-top:20px}
+}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <section class="who">
+    <div class="cloud" aria-live="polite">
+    <svg viewBox="0 0 300 180" preserveAspectRatio="none" aria-hidden="true"><path d="M62 154C28 160 6 135 22 110C-2 88 18 52 52 56C54 24 96 8 126 30C148 2 204 4 218 38C252 24 290 52 274 82C302 100 294 142 256 144C248 172 204 180 178 160C154 182 108 180 94 158C84 164 72 160 62 154Z" fill="#fff"/></svg>
+    <span id="txt"></span>
+  </div>
+    <div class="fly"><div class="me"><img src="prof.png" alt="" onerror="if(this.dataset.next){this.hidden=true}else{this.dataset.next=1;this.src='/prof.png'}"></div></div>
+  </section>
+  <section class="info">
+    <div class="num">404</div>
+    <h1>Nie znaleziono strony</h1>
+    <p>Ten adres nie istnieje albo strona została przeniesiona.</p>
+    <a href="https://aver.xi.to">Wróć na stronę główną</a>
+  </section>
+</main>
+<script>
+const txt=document.getElementById('txt');
+const texts=['Ups! Ta strona nie istnieje.','Szukałem wszędzie i nic.','Chodź, wracamy na główną!'];
+let n=0,i=0;
+function type(){
+  txt.textContent=texts[n].slice(0,++i);
+  if(i<texts[n].length)return setTimeout(type,55);
+  setTimeout(()=>{n=(n+1)%texts.length;i=0;type()},2000);
+}
+setTimeout(type,2100);
+
+const cv=document.getElementById('snow'),g=cv.getContext('2d');
+const size=()=>{cv.width=innerWidth;cv.height=innerHeight};
+addEventListener('resize',size);size();
+const flakes=Array.from({length:90},()=>({x:Math.random(),y:Math.random(),z:Math.random(),f:Math.random()*9}));
+(function snow(t){
+  g.clearRect(0,0,cv.width,cv.height);g.fillStyle='#fff';
+  for(const f of flakes){
+    f.y=(f.y+.0004+f.z*.0012)%1;
+    g.globalAlpha=.15+f.z*.5;g.beginPath();
+    g.arc(f.x*cv.width+Math.sin(t/1400+f.f)*14,f.y*cv.height,.6+f.z*2,0,7);g.fill();
+  }
+  requestAnimationFrame(snow);
+})(0);
+</script>
+</body>
+</html>
